@@ -1,17 +1,16 @@
-# הגדרת המהדר
 CC = gcc
-# דגלים לקומפילציה: -Wall מציג את כל האזהרות
+
 CFLAGS = -Wall
 
-# שם קובץ ההרצה
+# name of exc file
 TARGET = my_copy
 
-# ברירת המחדל - מה קורה כשמריצים make
+# make
 all: $(TARGET)
 
 $(TARGET): my_copy.c
 	$(CC) $(CFLAGS) -o $(TARGET) my_copy.c
 
-# ניקוי קבצי עזר
+# clean:
 clean:
 	rm -f $(TARGET)
