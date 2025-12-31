@@ -4,13 +4,13 @@ CC = gcc
 CFLAGS = -Wall
 
 # שם קובץ ההרצה
-TARGET = file_copy
+TARGET = my_copy
 
 # ברירת המחדל - מה קורה כשמריצים make
 all: $(TARGET)
 
-$(TARGET): file_copy.c
-	$(CC) $(CFLAGS) -o $(TARGET) file_copy.c
+$(TARGET): my_copy.c
+	$(CC) $(CFLAGS) -o $(TARGET) my_copy.c
 
 # ניקוי קבצי עזר
 clean:

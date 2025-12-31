@@ -7,7 +7,7 @@
 int main(int argc, char *argv[]) {
     //  Argument validation: Ensure exactly two arguments (source and destination) 
     if (argc != 3) {
-        const char *usage = "Usage: ./file_copy <source> <destination>\n";
+        const char *usage = "Usage: ./my_copy <source> <destination>\n";
         write(STDERR_FILENO, usage, 40); // Error message to stderr 
         return 1;
     }
